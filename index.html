@@ -75,5 +75,22 @@
             </nav>
         </header>
         <router-view :class="{ dark: store.dark }"></router-view>
-    </body>
+        <script>
+Object.defineProperty(window, 'enable', {
+    get: function() {
+        return {
+            set HTMLBodyElement(val) {
+                if (val === "XYNNCT EASTER") {
+                    console.log("%c 'Cause you can do it, I believe in you", "color: #a020f0; font-weight: bold; font-size: 16px;");
+                    console.log("%c Just don't give up and you will succeed, yeah", "color: #a020f0; font-weight: bold; font-size: 16px;");
+                    console.log("%c P L E A S E P H Y T O N you found it your a hacker", "color: #00ff00; font-family: monospace;");
+                    console.log("Click this: https://docs.google.com/document/d/1wmoRKQYJcqF-YD1nToa_kfKpib4m2YmleLKi8Rv9Q-c/edit?usp=sharing");
+                }
+            }
+        };
+    }
+});
+</script>
+        
+</body>
 </html>

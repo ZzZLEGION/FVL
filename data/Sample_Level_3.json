@@ -1,24 +1,26 @@
 {
-    "id": 57436521,
-    "name": "Sample Level 3",
-    "author": "Different Publisher",
-    "creators": ["Solo_Creator"],
-    "verifier": "Solo_Creator",
+    "id": 46122741,
+    "name": "[3] FINGERDASH FULL",
+    "author": "Music Sounds",
+    "verifier": "Music Sounds",
     "verification": "https://www.youtube.com/watch?v=ISTl28wKSXc",
     "percentToQualify": "100",
-    "password": "46290",
-    "records": [
+    "password": "free copy",
+    "records": [3
         {
-            "user": "Sample_Victor_1",
-            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
+            "user": "Nbayoungboy [GD]",
+            "link": "https://youtu.be/Toc44rtB8yY?si=PiLHHWRLGhf9jxP0",
             "percent": 100,
-            "hz": 360
+            "hz": 244
         },
         {
-            "user": "Sample_Victor_2",
-            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
+            "user": "TheMuelsa [GD]",
+            "link": "https://www.youtube.com/watch?v=9EmLnb4zQIA",
             "percent": 100,
-            "hz": 120
+            "hz": 360
         }
-    ]
-}
+    {
+        "user": "Merikite",
+            "link": "https://www.youtube.com/watch?v=I0mHCG6OLV4",
+            "percent": 100,
+            "hz": 237

@@ -1,18 +1,17 @@
 {
     "id": 57436521,
-    "name": "SampleLevel1",
-    "author": "LevelUploader",
-    "creators": ["Creator1", "Creator2", "Creator3"],
-    "verifier": "Verifier",
-    "verification": "https://www.youtube.com/watch?v=ISTl28wKSXc",
+    "name": "toe 2 full",
+    "author": "GDproxified",
+    "verifier": "Gdproxified,
+    "verification/showcase": "https://tinyurl.com/38kza76t",
     "percentToQualify": 56,
-    "password": "Not Copyable",
-    "records": [
+    "password": "free copy",
+    "records": [1
         {
-            "user": "Sample_Victor_1",
-            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
+            "user": "Gerthel",
+            "link": "https://www.youtube.com/watch?v=CbYfoNMQ3ow&list=RDCbYfoNMQ3ow&start_radio=1",
             "percent": 100,
-            "hz": 360
+            "hz": 115
         }
     ]
 }

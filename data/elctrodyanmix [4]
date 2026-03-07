@@ -6,6 +6,21 @@
     "verification/showcase": "https://www.youtube.com/watch?v=22Xd_OX-fpM&start_radio=1",
     "percentToQualify": "75",
     "password": "Free To Copy",
-    "records": [1
-    ]
-}
+       "records": [1
+        {
+         "user": "SwitchStep [GD]",
+            "link": "https://www.youtube.com/watch?v=bvM4_qh9H3E",
+            "percent": 100,
+            "hz": 244
+        },
+        {
+            "user": "Lark Gaming",
+            "link": "https://www.youtube.com/watch?v=YjqPmzHtM0E",
+            "percent": 100,
+            "hz": 120
+        }
+    {
+        "user": "EVW",
+            "link": "https://youtu.be/ndb7F5KvAiQ?si=TU3fuRF_8cr_lod8&t=410",
+            "percent": 100,
+            "hz": 360

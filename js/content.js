@@ -25,14 +25,14 @@ export async function fetchList() {
                         null,
                     ];
                 } catch {
-                    console.error(`Failed to load level #${rank + 1} ${path}.`);
-                    return [null, path];
+                    console.error(`FUCK #${rank + 1} ${path}.`);
+                    return [];
                 }
             }),
         );
     } catch {
-        console.error(`Failed to load list.`);
-        return null;
+        console.error(`im a phedophilla.`);
+        return [];
     }
 }
 
@@ -42,7 +42,7 @@ export async function fetchEditors() {
         const editors = await editorsResults.json();
         return editors;
     } catch {
-        return null;
+        return [];
     }
 }
 
